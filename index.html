@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo de productos tecnológicos: relojes, parlantes, baterías portátiles y audífonos." />
+  <title>EDTech | Tecnología para tu día a día</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="EDTech inicio">
+      <span class="brand-mark">ED</span>
+      <span>EDTech</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton" aria-label="Abrir carrito">
+      🛒 <span>Carrito</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">TECNOLOGÍA · CONECTIVIDAD · MOVILIDAD</span>
+        <h1>Productos tecnológicos para acompañar tu día.</h1>
+        <p>
+          Encuentra accesorios modernos, funcionales y seleccionados para trabajo,
+          estudio, deporte y entretenimiento.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Ver productos</a>
+          <a class="btn btn-secondary" href="#contacto">Hablar con nosotros</a>
+        </div>
+
+        <div class="hero-features">
+          <span>✓ Atención directa</span>
+          <span>✓ Catálogo actualizado</span>
+          <span>✓ Compra por WhatsApp</span>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-hidden="true">
+        <div class="device device-watch">⌚</div>
+        <div class="device device-headphones">🎧</div>
+        <div class="device device-speaker">🔊</div>
+        <div class="device device-battery">🔋</div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="productos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CATÁLOGO</span>
+          <h2>Encuentra tu próximo accesorio</h2>
+        </div>
+        <p>Filtra por categoría, busca por nombre y agrega productos a tu carrito.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filters" id="categoryFilters" aria-label="Filtros de categoría"></div>
+        <label class="search-box">
+          <span>🔎</span>
+          <input id="searchInput" type="search" placeholder="Buscar producto..." autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state hidden" id="emptyState">No encontramos productos con esos filtros.</p>
+    </section>
+
+<section class="about-section" id="nosotros">
+
+  <div>
+    <span class="eyebrow">NUESTRO EMPRENDIMIENTO</span>
+    <h2>Tecnología accesible y de calidad.</h2>
+  </div>
+
+  <div class="about-copy">
+
+    <p>
+      En <strong>EDTech</strong> creemos que disfrutar de buena tecnología
+      no tiene por qué ser costoso. Seleccionamos productos tecnológicos
+      modernos, funcionales y de calidad, buscando siempre ofrecer
+      alternativas accesibles para el día a día.
+    </p>
+
+    <p>
+      Queremos que encuentres tecnología que se adapte a tus necesidades
+      y a tu presupuesto, con una atención cercana, confiable y una
+      compra simple.
+    </p>
+
+    <p>
+      Explora nuestro catálogo y realiza tu pedido directamente por
+      <strong>WhatsApp</strong>. Por el momento, no solicitamos pagos
+      anticipados ni datos de tarjetas a través de nuestra página web.
+      El pago se realiza <strong>al momento de recibir tu producto</strong>,
+      para que puedas comprar con mayor tranquilidad y seguridad.
+    </p>
+
+  </div>
+
+</section>
+
+    <section class="contact-section" id="contacto">
+      <div>
+        <span class="eyebrow">CONTACTO</span>
+        <h2>¿Necesitas ayuda para elegir?</h2>
+        <p>Escríbenos y te orientamos según lo que necesitas.</p>
+      </div>
+      <a class="btn btn-primary" id="generalWhatsappButton" href="#" target="_blank" rel="noopener">
+        Escribir por WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>TechEmprende</strong>
+      <p>Tecnología para tu día a día.</p>
+    </div>
+    <p>© <span id="year"></span> TechEmprende. Todos los derechos reservados.</p>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">TU COMPRA</span>
+        <h2>Carrito</h2>
+      </div>
+      <button class="icon-button" id="closeCartButton" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+    <p class="empty-cart" id="emptyCart">Tu carrito está vacío.</p>
+
+    <div class="cart-summary">
+      <div>
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutButton">
+        Pedir por WhatsApp
+      </button>
+      <button class="btn btn-ghost btn-block" id="clearCartButton">
+        Vaciar carrito
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    Producto agregado al carrito
+  </div>
+<div class="product-modal" id="productModal">
+
+  <div class="product-modal-content">
+
+    <button
+      class="product-modal-close"
+      id="productModalClose"
+      aria-label="Cerrar"
+    >
+      ✕
+    </button>
+
+    <div id="productModalBody">
+    </div>
+
+  </div>
+
+</div>
+  <script src="app.js"></script>
+</body>
+</html>
