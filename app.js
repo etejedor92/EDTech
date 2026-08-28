@@ -51,8 +51,8 @@ const products = [
   category: "Relojes",
   price: 23990,
   images: [
-    "Images/SwFit5.jpg",
-    "Images/SwFit5.1.jpg",
+    "Images/SWFit5.jpg",
+    "Images/SWFit5.1.jpg",
     "Images/SwFit5.3.jpg"
     
   ],
@@ -271,7 +271,7 @@ const products = [
   price: 4990,
 
   images: [
-    "Images/UltrapodsMax2.jpg",
+    "Images/Ultrapodsmax2.jpg",
     "Images/UltrapodsMax.jpg",
     "Images/UltrapodsMax3.jpg"
 
@@ -324,7 +324,7 @@ const products = [
 ];
 
 let activeCategory = "Todos";
-let cart = JSON.parse(localStorage.getItem("techEmprendeCart") || "[]");
+let cart = JSON.parse(localStorage.getItem("edTechCart") || "[]");
 
 const productGrid = document.getElementById("productGrid");
 const categoryFilters = document.getElementById("categoryFilters");
@@ -748,7 +748,7 @@ function removeFromCart(productId) {
 }
 
 function persistCart() {
-  localStorage.setItem("techEmprendeCart", JSON.stringify(cart));
+  localStorage.setItem("edTechCart", JSON.stringify(cart));
 }
 
 function getCartDetails() {
